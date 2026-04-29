@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar" dir="auto">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تواصل معي</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="preload" as="image" href="http://cinemainfo.net/wp-content/uploads/2026/04/CC_20260429_235543.webp">
+    <link rel="preload" as="image" href="http://cinemainfo.net/wp-content/uploads/2026/04/55045-modified.webp">
+    <link rel="preload" as="image" href="http://cinemainfo.net/wp-content/uploads/2026/04/55044-modified.webp">
+    <link rel="preload" as="image" href="http://cinemainfo.net/wp-content/uploads/2026/04/55040-modified.webp">
+
+    <style>
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #1a1a1a;
+            --card-bg: #f8f9fa;
+            --card-hover: #ffffff;
+            --shadow: 0 8px 24px rgba(149, 157, 165, 0.15);
+            --shadow-hover: 0 12px 32px rgba(149, 157, 165, 0.25);
+            --primary-font: 'Poppins', sans-serif;
+            --arabic-font: 'Cairo', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: var(--primary-font);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            direction: ltr; /* Keeping buttons LTR for English names */
+        }
+
+        .container {
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+        }
+
+        .profile-section {
+            margin-bottom: 30px;
+        }
+
+        .profile-pic {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #fff;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            margin-bottom: 15px;
+        }
+
+        .profile-title {
+            font-family: var(--arabic-font);
+            font-size: 26px;
+            font-weight: 600;
+            margin-bottom: 5px;
+            color: #2d3436;
+        }
+
+        .profile-bio {
+            font-family: var(--arabic-font);
+            font-size: 15px;
+            color: #636e72;
+            font-weight: 400;
+            line-height: 1.5;
+        }
+
+        .links-container {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .link-card {
+            display: flex;
+            align-items: center;
+            background-color: var(--card-bg);
+            padding: 15px 20px;
+            border-radius: 16px;
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 500;
+            font-size: 16px;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .link-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-hover);
+            background-color: var(--card-hover);
+        }
+
+        .link-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 15px;
+            background-color: #fff;
+            padding: 2px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .link-text {
+            flex-grow: 1;
+            text-align: left;
+        }
+
+        .arrow-icon {
+            opacity: 0.5;
+            transition: transform 0.3s ease;
+        }
+
+        .link-card:hover .arrow-icon {
+            transform: translateX(5px);
+            opacity: 1;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            opacity: 0;
+            animation: fadeInUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .delay-1 { animation-delay: 0.1s; }
+        .delay-3 { animation-delay: 0.3s; }
+        .delay-4 { animation-delay: 0.5s; }
+        .delay-5 { animation-delay: 0.7s; }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="profile-section fade-in delay-1">
+            <img src="http://cinemainfo.net/wp-content/uploads/2026/04/CC_20260429_235543.webp" alt="Profile Picture" class="profile-pic" fetchpriority="high" loading="eager">
+            <h1 class="profile-title">تواصل معي</h1>
+            <p class="profile-bio">اختر منصة أدناه للتواصل مباشرة</p>
+        </div>
+
+        <div class="links-container">
+            
+            <a href="https://smrturl.co/a/saab40e11eb/19825?s1=" target="_blank" rel="noopener noreferrer" class="link-card fade-in delay-3">
+                <img src="http://cinemainfo.net/wp-content/uploads/2026/04/55045-modified.webp" alt="WhatsApp" class="link-icon" fetchpriority="high" loading="eager">
+                <span class="link-text">WhatsApp Call</span>
+                <span class="arrow-icon">→</span>
+            </a>
+
+            <a href="https://smrturl.co/a/saab40e11eb/19825?s1=" target="_blank" rel="noopener noreferrer" class="link-card fade-in delay-4">
+                <img src="http://cinemainfo.net/wp-content/uploads/2026/04/55044-modified.webp" alt="IMO" class="link-icon" fetchpriority="high" loading="eager">
+                <span class="link-text">Imo Call</span>
+                <span class="arrow-icon">→</span>
+            </a>
+
+            <a href="https://smrturl.co/a/saab40e11eb/19825?s1=" target="_blank" rel="noopener noreferrer" class="link-card fade-in delay-5">
+                <img src="http://cinemainfo.net/wp-content/uploads/2026/04/55040-modified.webp" alt="Direct Call" class="link-icon" fetchpriority="high" loading="eager">
+                <span class="link-text">Direct Call</span>
+                <span class="arrow-icon">→</span>
+            </a>
+
+        </div>
+    </div>
+
+    <script>
+        document.querySelectorAll('.link-card').forEach(card => {
+            card.addEventListener('mousedown', function() {
+                this.style.transform = 'scale(0.97)';
+            });
+            card.addEventListener('mouseup', function() {
+                this.style.transform = 'translateY(-4px)';
+            });
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+            });
+        });
+    </script>
+</body>
+</html>
